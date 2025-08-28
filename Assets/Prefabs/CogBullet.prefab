@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 7751721930512522496}
   - component: {fileID: 5734795852207061461}
   - component: {fileID: 4862501627534833508}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: CogBullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33,7 +33,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4289454561793157055
 SpriteRenderer:
@@ -109,7 +109,7 @@ Rigidbody2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 448
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
